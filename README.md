@@ -1,0 +1,2 @@
+# SecuritiesPractitionerQualificationExamination
+证券从业资格考试-总结文本
